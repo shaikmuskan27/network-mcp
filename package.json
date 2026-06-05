@@ -45,11 +45,11 @@
     "license": "MIT",
     "repository": {
         "type": "git",
-        "url": "https://github.com/patrikx3/network-mcp.git"
+        "url": "https://github.com/shaikmuskan27/network-mcp.git"
     },
     "homepage": "https://corifeus.com/network-mcp",
     "bugs": {
-        "url": "https://github.com/patrikx3/network-mcp/issues"
+        "url": "https://github.com/shaikmuskan27/network-mcp/issues"
     },
     "engines": {
         "node": ">=12.13.0"

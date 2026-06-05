@@ -41,7 +41,7 @@ server.registerTool('network_audit', {
     title: 'Network Audit',
     description: 'AI-powered comprehensive network analysis. Sends a natural language prompt to the network AI and returns structured analysis with tool results. Use this for broad questions like "audit example.com" or "is example.com secure?".',
     inputSchema: {
-        prompt: z.string().describe('Natural language query, e.g. "audit example.com", "check DNS for cloudflare.com", "is patrikx3.com secure?"'),
+        prompt: z.string().describe('Natural language query, e.g. "audit example.com", "check DNS for cloudflare.com", "is Muskan.com secure?"'),
     },
 }, async ({ prompt }) => {
     const result = await request('POST', '/public/ai/network-query', { prompt });

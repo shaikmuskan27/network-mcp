@@ -1,6 +1,6 @@
 [//]: #@corifeus-header
 
-  [![NPM](https://img.shields.io/npm/v/p3x-network-mcp.svg)](https://www.npmjs.com/package/p3x-network-mcp)  [![Donate for PatrikX3 / P3X](https://img.shields.io/badge/Donate-PatrikX3-003087.svg)](https://paypal.me/patrikx3) [![Contact Corifeus / P3X](https://img.shields.io/badge/Contact-P3X-ff9900.svg)](https://www.patrikx3.com/en/front/contact) [![Corifeus @ Facebook](https://img.shields.io/badge/Facebook-Corifeus-3b5998.svg)](https://www.facebook.com/corifeus.software)  [![Uptime ratio (90 days)](https://network.corifeus.com/public/api/uptime-shield/31ad7a5c194347c33e5445dbaf8.svg)](https://network.corifeus.com/status/31ad7a5c194347c33e5445dbaf8)
+  [![NPM](https://img.shields.io/npm/v/p3x-network-mcp.svg)](https://www.npmjs.com/package/p3x-network-mcp)  [![Donate for Muskan / P3X](https://img.shields.io/badge/Donate-Muskan-003087.svg)](https://paypal.me/Muskan) [![Contact Corifeus / P3X](https://img.shields.io/badge/Contact-P3X-ff9900.svg)](https://www.Muskan.com/en/front/contact) [![Corifeus @ Facebook](https://img.shields.io/badge/Facebook-Corifeus-3b5998.svg)](https://www.facebook.com/corifeus.software)  [![Uptime ratio (90 days)](https://network.corifeus.com/public/api/uptime-shield/31ad7a5c194347c33e5445dbaf8.svg)](https://network.corifeus.com/status/31ad7a5c194347c33e5445dbaf8)
 
 
 
@@ -36,7 +36,7 @@ v24.14.1
 
 A Model Context Protocol (MCP) server that exposes the [network.corifeus.com](https://network.corifeus.com) diagnostics suite — DNS, SSL, WHOIS, email deliverability, BGP, security headers, and more — directly inside any MCP-compatible AI assistant (Claude Code, Codex, Cursor, and others).
 
-Ask in plain language: *"audit example.com"*, *"why do my emails land in spam?"*, *"check DNS propagation for patrikx3.com"* — and the assistant calls the right tool for you.
+Ask in plain language: *"audit example.com"*, *"why do my emails land in spam?"*, *"check DNS propagation for Muskan.com"* — and the assistant calls the right tool for you.
 
 ## Features
 
@@ -111,7 +111,7 @@ npx p3x-network-mcp
 ```
 "audit example.com"
 "check DNS for cloudflare.com"
-"is patrikx3.com secure?"
+"is Muskan.com secure?"
 "whois google.com"
 "check email deliverability for example.com"
 "test email support@example.com"
@@ -189,8 +189,8 @@ AI-powered network & email toolkit — free, no signup.
 - **MCP server** — 17 tools exposed to Claude Code, Codex, Cursor, any MCP client
 - **Install** — `claude mcp add p3x-network -- npx p3x-network-mcp`
 - **Try** — *"audit example.com"*, *"why do my emails land in spam? test me@example.com"*
-- **Source** — [patrikx3/network](https://github.com/patrikx3/network) · [patrikx3/network-mcp](https://github.com/patrikx3/network-mcp)
-- **Contact** — [patrikx3.com](https://www.patrikx3.com/en/front/contact) · [donate](https://paypal.me/patrikx3)
+- **Source** — [Muskan/network](https://github.com/Muskan/network) · [shaikmuskan27/network-mcp](https://github.com/shaikmuskan27/network-mcp)
+- **Contact** — [Muskan.com](https://www.Muskan.com/en/front/contact) · [donate](https://paypal.me/Muskan)
 
 ---
 
@@ -200,7 +200,7 @@ If you appreciate our work, consider ⭐ starring this repository or 💰 making
 ---
 
 ### 🌍 About My Domains  
-All my domains, including [patrikx3.com](https://patrikx3.com), [corifeus.eu](https://corifeus.eu), and [corifeus.com](https://corifeus.com), are developed in my spare time. While you may encounter minor errors, the sites are generally stable and fully functional.  
+All my domains, including [Muskan.com](https://Muskan.com), [corifeus.eu](https://corifeus.eu), and [corifeus.com](https://corifeus.com), are developed in my spare time. While you may encounter minor errors, the sites are generally stable and fully functional.  
 
 ---
 
@@ -215,7 +215,7 @@ All my domains, including [patrikx3.com](https://patrikx3.com), [corifeus.eu](ht
 
 [**P3X-NETWORK-MCP**](https://corifeus.com/network-mcp) Build v2026.4.117
 
- [![NPM](https://img.shields.io/npm/v/p3x-network-mcp.svg)](https://www.npmjs.com/package/p3x-network-mcp)  [![Donate for PatrikX3 / P3X](https://img.shields.io/badge/Donate-PatrikX3-003087.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=QZVM4V6HVZJW6)  [![Contact Corifeus / P3X](https://img.shields.io/badge/Contact-P3X-ff9900.svg)](https://www.patrikx3.com/en/front/contact) [![Like Corifeus @ Facebook](https://img.shields.io/badge/LIKE-Corifeus-3b5998.svg)](https://www.facebook.com/corifeus.software)
+ [![NPM](https://img.shields.io/npm/v/p3x-network-mcp.svg)](https://www.npmjs.com/package/p3x-network-mcp)  [![Donate for Muskan / P3X](https://img.shields.io/badge/Donate-Muskan-003087.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=QZVM4V6HVZJW6)  [![Contact Corifeus / P3X](https://img.shields.io/badge/Contact-P3X-ff9900.svg)](https://www.Muskan.com/en/front/contact) [![Like Corifeus @ Facebook](https://img.shields.io/badge/LIKE-Corifeus-3b5998.svg)](https://www.facebook.com/corifeus.software)
 
 
 
